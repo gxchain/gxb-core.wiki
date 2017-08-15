@@ -190,5 +190,27 @@ unlocked >>> get_witness <accountname>
 
 `id`和`signing_key`是两个重要的参数，通过这两个参数获得签名密钥的私钥：
 
+```
+unlocked >>> dump_private_keys
+[[
+  ...
+  ],[
+"GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8",
+"5JGi7DM7J8fSTizZ4D9roNgd8dUc5pirUe9taxYCUUsnvQ4zCaQ"
+  ]
+]
+```
+
+现在需要开始运行，所以关闭钱包（ctrl-d），并关闭证人（ctrl-c），并再次运行见证人节点。
+
+```
+./programs/witness_node/witness_node --data-dir=trusted_node \ 
+--rpc-endpoint=127.0.0.1:28090 --p2p-endpoint=0.0.0.0:6789 \
+--log-file -w '"1.6.12"' \
+--private-key '["GXC6TvwmSY4c5zBT9cMEb8jKAQtBrCZyT5ggjsPvCKZewjZeJnL11", \
+"5Jux91EswkCZC5JuQ3Zi3GLZRKwwCPpnChQroSUc4o2RufAjaUY"]'
+
+```
+
 
 
