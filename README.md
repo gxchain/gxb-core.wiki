@@ -172,5 +172,13 @@ unlocked >>> vote_for_witness <accountname> <witness accountname> true true
 
 等到下一个维护间隔，即生效。
 
+使用见证人对象`get_witness`并注意两件事情。该`id`显示在`get_global_properties`接口中的活跃见证人中，我们将需要使用`witness_node`命令行来产生区块。我们还需要公布`signing_key`可以用来查找对应的私钥。
 
+运行`dump_private_keys`它列出公钥私钥对来查找私钥。
+
+警告：`dump_private_keys`将在终端上不加密地显示密钥，不要让别人窥视。
+
+```
+
+```
 
