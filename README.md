@@ -163,7 +163,7 @@ unlocked >>> get_global_properties
   ...
 ```
 
-由股东投票：
+由股东投票（10GXC）：
 
 ```
 unlocked >>> vote_for_witness <accountname> <witness accountname> true true
