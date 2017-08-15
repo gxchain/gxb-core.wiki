@@ -1,3 +1,14 @@
-# My Awesome Book
+# 如何成为见证人节点说明文档
 
-This file file serves as your book's preface, a great place to describe your book's content and ideas.
+本文档介绍了如何在公信链网络中成为一个见证人。这里需要注意的是成为见证人需要注册费用。
+
+## 流程简介
+
+1. 创建一个钱包
+2. 导入账户和资金
+3. 将账户升级为终身会员\(2000GXC\)
+4. 登记成为新的见证人\(1000GXC\)
+5. 为新的见证人投票\(20GXC\)
+
+
+
