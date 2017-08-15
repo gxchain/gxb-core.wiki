@@ -170,5 +170,7 @@ unlocked >>> vote_for_witness <accountname> <witness accountname> true true
 [a transaction in json format]
 ```
 
+等到下一个维护间隔，即生效。
+
 
 
