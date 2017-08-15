@@ -179,6 +179,16 @@ unlocked >>> vote_for_witness <accountname> <witness accountname> true true
 警告：`dump_private_keys`将在终端上不加密地显示密钥，不要让别人窥视。
 
 ```
-
+unlocked >>> get_witness <accountname>
+{
+  [...]
+  "id": "1.6.10",
+  "signing_key": "GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8",
+  [...]
+}
 ```
+
+`id`和`signing_key`是两个重要的参数，通过这两个参数获得签名密钥的私钥：
+
+
 
