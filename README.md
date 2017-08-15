@@ -219,5 +219,12 @@ private-key = ["GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8",\
 "5JGi7DM7J8fSTizZ4D9roNgd8dUc5pirUe9taxYCUUsnvQ4zCaQ"]
 ```
 
+现在可以看到运行界面中显示见证人签名的区块：
+
+```
+Witness 1.6.10 production slot has arrived; generating a block now...
+Generated block #367 with timestamp 2015-07-05T20:46:30 at time 2015-07-05T20:46:30
+```
+
 
 
