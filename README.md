@@ -211,5 +211,13 @@ unlocked >>> dump_private_keys
 "5JGi7DM7J8fSTizZ4D9roNgd8dUc5pirUe9taxYCUUsnvQ4zCaQ"]'
 ```
 
+或者，也可以将下面这一行添加到config.ini中：
+
+```
+witness-id = "1.6.10"
+private-key = ["GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8",\
+"5JGi7DM7J8fSTizZ4D9roNgd8dUc5pirUe9taxYCUUsnvQ4zCaQ"]
+```
+
 
 
