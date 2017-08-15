@@ -207,8 +207,8 @@ unlocked >>> dump_private_keys
 ./programs/witness_node/witness_node --data-dir=trusted_node \ 
 --rpc-endpoint=127.0.0.1:28090 --p2p-endpoint=0.0.0.0:6789 \
 --log-file -w '"1.6.12"' \
---private-key '["GXC6TvwmSY4c5zBT9cMEb8jKAQtBrCZyT5ggjsPvCKZewjZeJnL11", \
-"5Jux91EswkCZC5JuQ3Zi3GLZRKwwCPpnChQroSUc4o2RufAjaUY"]'
+--private-key '["GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8", \
+"5JGi7DM7J8fSTizZ4D9roNgd8dUc5pirUe9taxYCUUsnvQ4zCaQ"]'
 ```
 
 
