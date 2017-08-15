@@ -209,7 +209,6 @@ unlocked >>> dump_private_keys
 --log-file -w '"1.6.12"' \
 --private-key '["GXC6TvwmSY4c5zBT9cMEb8jKAQtBrCZyT5ggjsPvCKZewjZeJnL11", \
 "5Jux91EswkCZC5JuQ3Zi3GLZRKwwCPpnChQroSUc4o2RufAjaUY"]'
-
 ```
 
 
