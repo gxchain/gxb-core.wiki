@@ -223,7 +223,7 @@ private-key = ["GPH7vQ7GmRSJfDHxKdBmWMeDMFENpmHWKn99J457BNApiX1T5TNM8",\
 
 ```
 Witness 1.6.10 production slot has arrived; generating a block now...
-Generated block #367 with timestamp 2015-07-05T20:46:30 at time 2015-07-05T20:46:30
+Generated block #367 with timestamp 2017-08-05T20:46:30 at time 2017-08-05T20:46:30
 ```
 
 
