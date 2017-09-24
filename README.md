@@ -85,7 +85,7 @@ XXXXXXX GXC
 升级账户为终身会员（费用为2000GXC）。
 
 ```
-unlocked >>> upgrade_account <accountname> true
+unlocked >>> upgrade_account <accountname> <asset_symbol> true
 [a transaction in json format]
 ```
 
