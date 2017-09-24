@@ -120,7 +120,7 @@ unlocked >>> get_global_properties
 下面创建一个可以投票的见证对象：
 
 ```
-unlocked >>> create_witness <accountname> "url-to-proposal" true
+unlocked >>> create_witness <accountname> "url-to-proposal" <asset_symbol> true
 {
   "ref_block_num": 139,
   "ref_block_prefix": 3692461913,
