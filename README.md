@@ -82,7 +82,7 @@ unlocked >>> list_account_balances <accountname>
 XXXXXXX GXC
 ```
 
-升级账户为终身会员（费用为2000GXC）。
+升级账户为终身会员（费用为2000GXC，&lt;asset\_symbol&gt;为资产符号，例如“GXC”、“GXS”）。
 
 ```
 unlocked >>> upgrade_account <accountname> <asset_symbol> true
